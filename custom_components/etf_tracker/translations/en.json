@@ -1,0 +1,73 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ETF Tracker",
+        "description": "Pick the currency your wealth should be shown in.",
+        "data": {
+          "base_currency": "Base currency"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "ETF Tracker is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "update_minutes": "Price update interval (minutes)"
+        }
+      }
+    }
+  },
+  "services": {
+    "add_transaction": {
+      "name": "Add transaction",
+      "description": "Record a buy, sell or dividend for an ETF that is already tracked.",
+      "fields": {
+        "symbol": {
+          "name": "Symbol",
+          "description": "Yahoo symbol of a tracked ETF."
+        },
+        "type": {
+          "name": "Type",
+          "description": "Buy, sell or dividend."
+        },
+        "date": {
+          "name": "Date",
+          "description": "Defaults to today."
+        },
+        "quantity": {
+          "name": "Quantity",
+          "description": "Number of shares."
+        },
+        "price": {
+          "name": "Price",
+          "description": "Price per share in the ETF's currency."
+        },
+        "fees": {
+          "name": "Fees",
+          "description": "Fees in the ETF's currency."
+        },
+        "amount": {
+          "name": "Amount",
+          "description": "Dividend received, in the ETF's currency."
+        },
+        "fx_rate": {
+          "name": "Exchange rate",
+          "description": "Base currency per 1 unit of ETF currency."
+        },
+        "note": {
+          "name": "Note",
+          "description": "Free text."
+        }
+      }
+    },
+    "refresh": {
+      "name": "Refresh prices",
+      "description": "Download all prices again."
+    }
+  }
+}

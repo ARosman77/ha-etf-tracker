@@ -1,0 +1,12 @@
+add_transaction:
+  fields:
+    symbol: {required: true, example: "VWCE.DE", selector: {text: }}
+    type: {required: true, selector: {select: {options: [buy, sell, dividend]}}}
+    date: {selector: {date: }}
+    quantity: {selector: {number: {min: 0, step: any, mode: box}}}
+    price: {selector: {number: {min: 0, step: any, mode: box}}}
+    fees: {selector: {number: {min: 0, step: any, mode: box}}}
+    amount: {selector: {number: {min: 0, step: any, mode: box}}}
+    fx_rate: {selector: {number: {min: 0, step: any, mode: box}}}
+    note: {selector: {text: }}
+refresh:
